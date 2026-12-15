@@ -27,6 +27,7 @@ This repository contains my daily Data Structures & Algorithms (DSA) revision pr
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0001-two-sum) |
+| [0042-trapping-rain-water](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0042-trapping-rain-water) |
 | [0198-house-robber](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0198-house-robber) |
 | [0417-pacific-atlantic-water-flow](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0417-pacific-atlantic-water-flow) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0628-maximum-product-of-three-numbers) |
@@ -179,6 +180,7 @@ This repository contains my daily Data Structures & Algorithms (DSA) revision pr
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0042-trapping-rain-water) |
 | [0115-distinct-subsequences](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0115-distinct-subsequences) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0198-house-robber) |
@@ -225,6 +227,7 @@ This repository contains my daily Data Structures & Algorithms (DSA) revision pr
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0145-binary-tree-postorder-traversal) |
@@ -325,6 +328,7 @@ This repository contains my daily Data Structures & Algorithms (DSA) revision pr
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0042-trapping-rain-water) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 ## Greedy
 |  |
@@ -360,4 +364,8 @@ This repository contains my daily Data Structures & Algorithms (DSA) revision pr
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0023-merge-k-sorted-lists) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
