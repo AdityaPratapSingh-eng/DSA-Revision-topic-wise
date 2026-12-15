@@ -135,6 +135,7 @@ This repository contains my daily Data Structures & Algorithms (DSA) revision pr
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0023-merge-k-sorted-lists) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -343,4 +344,20 @@ This repository contains my daily Data Structures & Algorithms (DSA) revision pr
 |  |
 | ------- |
 | [0620-not-boring-movies](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0620-not-boring-movies) |
+## Linked List
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0023-merge-k-sorted-lists) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0023-merge-k-sorted-lists) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
