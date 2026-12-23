@@ -34,6 +34,7 @@ This repository contains my daily Data Structures & Algorithms (DSA) revision pr
 | [0695-max-area-of-island](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0695-max-area-of-island) |
 | [0835-image-overlap](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0877-stone-game) |
+| [0973-k-closest-points-to-origin](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0994-rotting-oranges) |
 | [1260-shift-2d-grid](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/1260-shift-2d-grid) |
 | [1288-remove-covered-intervals](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/1288-remove-covered-intervals) |
@@ -137,6 +138,7 @@ This repository contains my daily Data Structures & Algorithms (DSA) revision pr
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0023-merge-k-sorted-lists) |
+| [0973-k-closest-points-to-origin](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0973-k-closest-points-to-origin) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -201,6 +203,7 @@ This repository contains my daily Data Structures & Algorithms (DSA) revision pr
 |  |
 | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0628-maximum-product-of-three-numbers) |
+| [0973-k-closest-points-to-origin](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0973-k-closest-points-to-origin) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1288-remove-covered-intervals](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/1331-rank-transform-of-an-array) |
@@ -212,6 +215,7 @@ This repository contains my daily Data Structures & Algorithms (DSA) revision pr
 | [0628-maximum-product-of-three-numbers](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0877-stone-game) |
+| [0973-k-closest-points-to-origin](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0973-k-closest-points-to-origin) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -325,6 +329,7 @@ This repository contains my daily Data Structures & Algorithms (DSA) revision pr
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0836-rectangle-overlap) |
+| [0973-k-closest-points-to-origin](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0973-k-closest-points-to-origin) |
 ## Two Pointers
 |  |
 | ------- |
@@ -356,6 +361,7 @@ This repository contains my daily Data Structures & Algorithms (DSA) revision pr
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0023-merge-k-sorted-lists) |
+| [0973-k-closest-points-to-origin](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0973-k-closest-points-to-origin) |
 ## Merge Sort
 |  |
 | ------- |
@@ -368,4 +374,12 @@ This repository contains my daily Data Structures & Algorithms (DSA) revision pr
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0042-trapping-rain-water) |
+## Quickselect
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/AdityaPratapSingh-eng/DSA-Revision-topic-wise/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
